@@ -10,7 +10,7 @@ Base packs are tile sets that include a view of the entire world. Download a bas
 Zone	 					|	Levels	|	Size	|	Download Link
 ---							| 	---		|	---		| 	---
 World 						|	0-6		|	7MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8UzVFdlQ0XzhrMzA)
-World + North America 		| 	0-10	|	104MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8NzFGU0dEUzdyZTA)
+World + United States 		| 	0-10	|	104MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8NzFGU0dEUzdyZTA)
 
 
 
