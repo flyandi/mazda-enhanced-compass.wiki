@@ -1,5 +1,3 @@
-# Setup and Installation Guide
-
 Before we start, please read the warning below. 
 
 **WARNING: The installation of this application requires modifications to your Mazda Connect system.
