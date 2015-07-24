@@ -21,9 +21,9 @@ Tile packs include detailed map information. Use these along with the base pack.
 
 Zone	 		|	Region		|	Sub Region 			|	Size	|	Download
 ---				|	---			| 	---					|	---		|	---
-North America 	|	US 			|   Arkansas 			|  	1.5GB   | 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SGI0NnBqRld4aWc)
-North America  	|	US  		|  	Delaware 			|  	135MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
-North America 	|	US 			| 	District of Columbia| 	35MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
-North America  	| 	US 			| 	New Jersey			| 	1.1GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
-North America  	|	US 			| 	Rhode Island		| 	135MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America 	|	US 			|   Arkansas 			|  	1.0GB   | 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SGI0NnBqRld4aWc)
+North America  	|	US  		|  	Delaware 			|  	138MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
+North America 	|	US 			| 	District of Columbia| 	33MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America  	| 	US 			| 	New Jersey			| 	976MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America  	|	US 			| 	Rhode Island		| 	120MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
 North America	|	US			|	Southern California |	1.9GB 	|	[Download](https://mega.nz/#!6hNzBJSR!7oUsURTjZKvrwMhiKQb7Wy_PLB4a-PTZXdhIDSk0AaQ)
