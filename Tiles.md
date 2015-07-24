@@ -9,8 +9,8 @@ Base packs are tile sets that include a view of the entire world. Download a bas
 
 Zone	 					|	Levels	|	Size	|	Download Link
 ---							| 	---		|	---		| 	---
-World 						|	0-6		|	7MB 	| 	https://drive.google.com/open?id=0B-GwhRSdJBq8UzVFdlQ0XzhrMzA
-World + North America 		| 	0-10	|	104MB 	|	https://drive.google.com/open?id=0B-GwhRSdJBq8NzFGU0dEUzdyZTA
+World 						|	0-6		|	7MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8UzVFdlQ0XzhrMzA)
+World + North America 		| 	0-10	|	104MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8NzFGU0dEUzdyZTA)
 
 
 
@@ -21,5 +21,5 @@ Tile packs include detailed map information. Use these along with the base pack.
 Zone	 		|	Region		|	Sub Region 			|	Size	|	Download Link
 ---				|	---			| 	---					|	---		|	---
 North America 	|	US 			|   Arkansas 			|  	
-North America 	|	US 			| 	District of Columbia| 	35MB  	| 	https://drive.google.com/open?id=0B-GwhRSdJBq8b0JKSzFEZnljdkk
-North America	|	US			|	Southern California |	1.9GB 	|	https://mega.nz/#!6hNzBJSR!7oUsURTjZKvrwMhiKQb7Wy_PLB4a-PTZXdhIDSk0AaQ
+North America 	|	US 			| 	District of Columbia| 	35MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8b0JKSzFEZnljdkk)
+North America	|	US			|	Southern California |	1.9GB 	|	[Download](https://mega.nz/#!6hNzBJSR!7oUsURTjZKvrwMhiKQb7Wy_PLB4a-PTZXdhIDSk0AaQ)
