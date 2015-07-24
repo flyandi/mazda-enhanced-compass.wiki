@@ -2,6 +2,8 @@ This page includes download links to all publicly available tiles for the Enhanc
 
 If you want to learn how to create your own tiles go to https://github.com/flyandi/mazda-enhanced-compass-map
 
+All tile packs are in 7zip format which provides the best optimized compression. Most ZIP extractors support the 7zip format for extraction, if not you may need to install the 7zip extraction tool found [here](http://www.7-zip.org/).
+
 
 ## Base Packs
 
@@ -9,9 +11,8 @@ Base packs are tile sets that include a view of the entire world. Download a bas
 
 Zone	 					|	Levels	|	Size	|	Download
 ---							| 	---		|	---		| 	---
-World 						|	0-6		|	7MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8UzVFdlQ0XzhrMzA)
-World + United States 		| 	0-10	|	104MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8NzFGU0dEUzdyZTA)
-
+World 						|	0-6		|	6MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cU44TFNhVmlIMXc)
+World + United States 		| 	0-10	|	71MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8Rkg2WGZTSmg0S1E)
 
 
 ## Tile Packs
@@ -20,6 +21,9 @@ Tile packs include detailed map information. Use these along with the base pack.
 
 Zone	 		|	Region		|	Sub Region 			|	Size	|	Download
 ---				|	---			| 	---					|	---		|	---
-North America 	|	US 			|   Arkansas 			|  	
-North America 	|	US 			| 	District of Columbia| 	35MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8b0JKSzFEZnljdkk)
+North America 	|	US 			|   Arkansas 			|  	1.5GB   | 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SGI0NnBqRld4aWc)
+North America  	|	US  		|  	Delaware 			|  	135MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
+North America 	|	US 			| 	District of Columbia| 	35MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America  	| 	US 			| 	New Jersey			| 	1.1GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America  	|	US 			| 	Rhode Island		| 	135MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
 North America	|	US			|	Southern California |	1.9GB 	|	[Download](https://mega.nz/#!6hNzBJSR!7oUsURTjZKvrwMhiKQb7Wy_PLB4a-PTZXdhIDSk0AaQ)
