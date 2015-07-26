@@ -6,7 +6,7 @@ All tile packs are in 7zip format which provides the best optimized compression.
 
 ## Tip
 
-Since some tile packs are pretty large. Download or copy them directly to the ```./tiles/``` folder on the prepared SD-Card and extracted them directly on the SD-Card. That will safe time.
+Since some tile packs are pretty large. Download or copy them directly to the ```./tiles/``` folder on the prepared SD-Card and extracted them directly on the SD-Card. That will save time.
 
 ## Base Packs
 
