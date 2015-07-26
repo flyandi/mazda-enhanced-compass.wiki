@@ -30,18 +30,20 @@ North America 	| 	US 			|  	California 	 		| 	4.8GB		|	3.9GB 	| 	[Download](http
 North America  	|  	US  		|  	Colorado 			|  	1.8GB		| 	1.5GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8VTZ6b1lpNDNHQkk)
 North America   | 	US 			| 	Connecticut 		| 	530MB		| 	443MB   | 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZEVlaUdSOGRyTGM)
 North America  	|	US  		|  	Delaware 			|  	170MB		| 	138MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
-North America 	|	US 			| 	District of Columbia| 	36MB		| 	33MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America 	|	US 			| 	District of Columbia| 	36MB		| 	33MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SXlWazlQMElWRVU)
 North America  	|  	US  		|  	Florida 			|  	2.4GB		| 	2.2GB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZFJNWXFEcE1ndlk)
 North America  	| 	US 			|  	Main 				| 	1.1GB		| 	814MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8a0hmRkIxbFBsS3c)
 North America 	| 	US 			| 	Massachusetts 		| 	1.4GB		| 	1.1GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cUxhSE5SZFY5d2M)
 North America 	| 	US 			| 	Maryland 			| 	1.1GB		| 	924MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8aUtvSmx5ZXRRa2s)
 North America 	| 	US 			| 	Nevada 				|  	470MB		| 	392MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8T3ZHbFZIZ3l2WFE)
 North America  	| 	US 			|	New Hampshire 		| 	560MB		| 	464MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3A5cEdMQ2IxVHc)
-North America  	| 	US 			| 	New Jersey			| 	1.2GB		| 	976MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America  	| 	US 			| 	New Jersey			| 	1.2GB		| 	976MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8eHBhNU1NaVZ4dFE)
 North America 	|	US 			| 	New York 			| 	2.7GB		| 	2.2GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3RjT1d3MTVvQms)
 North America  	|	US 			| 	Pennsylvania		| 	3.0GB		| 	2.5GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8YXYzZnoxSVJwN2s)
 North America  	|	US 			| 	Rhode Island		| 	137MB		| 	120MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America  	|  	US  		|   Texas 				|  	  			|   6GB 	|  	[Download]()
 North America	|	US			|	Vermont				|	442MB		| 	361MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SUNucS1WUE1PemM)
+North America  	| 	US 			| 	Virginia 			|  				|  	2.2GB  	| 	[Download]()
 
 
 ## Help with the project
