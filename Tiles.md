@@ -32,8 +32,8 @@ North America   | 	US 			| 	Connecticut 		| 	530MB		| 	443MB   | 	[Download](htt
 North America  	|	US  		|  	Delaware 			|  	170MB		| 	138MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
 North America 	|	US 			| 	District of Columbia| 	36MB		| 	33MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
 North America  	|  	US  		|  	Florida 			|  	2.4GB		| 	2.2GB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZFJNWXFEcE1ndlk)
-North America  	| 	US 			|  	Main 				| 				| 	814MB 	| 	[Download]()
-North America 	| 	US 			| 	Massachusetts 		| 	1.1GB		| 	1.1GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cUxhSE5SZFY5d2M)
+North America  	| 	US 			|  	Main 				| 	1.1GB		| 	814MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8a0hmRkIxbFBsS3c)
+North America 	| 	US 			| 	Massachusetts 		| 	1.4GB		| 	1.1GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cUxhSE5SZFY5d2M)
 North America 	| 	US 			| 	Maryland 			| 	1.1GB		| 	924MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8aUtvSmx5ZXRRa2s)
 North America 	| 	US 			| 	Nevada 				|  	470MB		| 	392MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8T3ZHbFZIZ3l2WFE)
 North America  	| 	US 			|	New Hampshire 		| 	560MB		| 	464MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3A5cEdMQ2IxVHc)
@@ -42,3 +42,11 @@ North America 	|	US 			| 	New York 			| 	2.7GB		| 	2.2GB 	| 	[Download](https://
 North America  	|	US 			| 	Pennsylvania		| 	3.0GB		| 	2.5GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8YXYzZnoxSVJwN2s)
 North America  	|	US 			| 	Rhode Island		| 	137MB		| 	120MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
 North America	|	US			|	Vermont				|	442MB		| 	361MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SUNucS1WUE1PemM)
+
+
+## Help with the project
+
+If you like to contribute, please send me a couple bucks. Hosting these files is expensive.
+
+<a href='https://pledgie.com/campaigns/29849'><img alt='Click here to lend your support to: Mazda Enhanced Compass  and make a donation at pledgie.com !' src='https://pledgie.com/campaigns/29849.png?skin_name=chrome' border='0' ></a>
+
