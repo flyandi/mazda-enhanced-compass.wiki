@@ -24,7 +24,7 @@ Tile packs include detailed map information. Use these along with the base pack.
 
 Zone	 		|	Region		|	Sub Region 			|	Required	| 	DL Size	|	Download
 ---				|	---			| 	---					|	---			|	---		| 	---
-North America 	| 	US  		| 	Arizona 			| 				| 	1.2GB 	| 	[Download]()
+North America 	| 	US  		| 	Arizona 			| 	1.5GB		| 	1.2GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8Zno0ZmQ0bTNvM1k)
 North America 	|	US 			|   Arkansas 			|   1.6GB		|	1.0GB   |	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SGI0NnBqRld4aWc)
 North America 	| 	US 			|  	California 	 		| 	4.8GB		|	3.9GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8b0gzb2R1NXRTSFE)
 North America  	|  	US  		|  	Colorado 			|  	1.8GB		| 	1.5GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8VTZ6b1lpNDNHQkk)
