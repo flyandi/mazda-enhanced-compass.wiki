@@ -9,27 +9,30 @@ All tile packs are in 7zip format which provides the best optimized compression.
 
 Base packs are tile sets that include a view of the entire world. Download a base pack first and then continue to download a tile pack for your area.
 
-Zone	 					|	Levels	|	Size	|	Download
----							| 	---		|	---		| 	---
-World 						|	0-6		|	6MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cU44TFNhVmlIMXc)
-World + United States 		| 	0-10	|	71MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8Rkg2WGZTSmg0S1E)
+Zone	 					|	Levels	|	Required	|	DL Size	|	Download
+---							| 	---		|	---			|	---		| 	---
+World 						|	0-6		|	8MB			|	6MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cU44TFNhVmlIMXc)
+World + United States 		| 	0-10	|	105MB		|	71MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8Rkg2WGZTSmg0S1E)
 
 
 ## Tile Packs
 
 Tile packs include detailed map information. Use these along with the base pack.
 
-Zone	 		|	Region		|	Sub Region 			|	Size	|	Download
----				|	---			| 	---					|	---		|	---
-North America 	|	US 			|   Arkansas 			|  	1.0GB   | 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SGI0NnBqRld4aWc)
-North America  	|  	US  		|  	Colorado 			|  	1.5GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8VTZ6b1lpNDNHQkk)
-North America   | 	US 			| 	Connecticut 		| 	443MB   | 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZEVlaUdSOGRyTGM)
-North America  	|	US  		|  	Delaware 			|  	138MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
-North America 	|	US 			| 	District of Columbia| 	33MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
-North America  	|  	US  		|  	Florida 			|  	2.2GB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZFJNWXFEcE1ndlk)
-North America 	| 	US 			| 	Maryland 			| 	924MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8aUtvSmx5ZXRRa2s)
-North America  	| 	US 			| 	New Jersey			| 	976MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
-North America  	| 	US 			|	New Hampshire 		| 	464MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3A5cEdMQ2IxVHc)
-North America 	|	US 			| 	New York 			| 	2.2GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3RjT1d3MTVvQms)
-North America  	|	US 			| 	Rhode Island		| 	120MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
-North America	|	US			|	Southern California |	1.9GB 	|	[Download](https://mega.nz/#!6hNzBJSR!7oUsURTjZKvrwMhiKQb7Wy_PLB4a-PTZXdhIDSk0AaQ)
+Zone	 		|	Region		|	Sub Region 			|	Required	| 	DL Size	|	Download
+---				|	---			| 	---					|	---			|	---		| 	---
+North America 	| 	US  		| 	Arizona 			| 				| 	1.2GB 	| 	[Download]()
+North America 	|	US 			|   Arkansas 			|   1.6GB		|	1.0GB   |	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SGI0NnBqRld4aWc)
+North America 	| 	US 			|  	California 	 		| 	4.8GB		|	3.9GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8b0gzb2R1NXRTSFE)
+North America  	|  	US  		|  	Colorado 			|  	1.8GB		| 	1.5GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8VTZ6b1lpNDNHQkk)
+North America   | 	US 			| 	Connecticut 		| 	530MB		| 	443MB   | 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZEVlaUdSOGRyTGM)
+North America  	|	US  		|  	Delaware 			|  	170MB		| 	138MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
+North America 	|	US 			| 	District of Columbia| 	36MB		| 	33MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America  	|  	US  		|  	Florida 			|  	2.4GB		| 	2.2GB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZFJNWXFEcE1ndlk)
+North America 	| 	US 			| 	Maryland 			| 	1.1GB		| 	924MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8aUtvSmx5ZXRRa2s)
+North America 	| 	US 			| 	Nevada 				|  	470MB		| 	392MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8T3ZHbFZIZ3l2WFE)
+North America  	| 	US 			|	New Hampshire 		| 	560MB		| 	464MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3A5cEdMQ2IxVHc)
+North America  	| 	US 			| 	New Jersey			| 	1.2GB		| 	976MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America 	|	US 			| 	New York 			| 	2.7GB		| 	2.2GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3RjT1d3MTVvQms)
+North America  	|	US 			| 	Rhode Island		| 	137MB		| 	120MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
+North America	|	US			|	Vermont				|	442MB		| 	361MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SUNucS1WUE1PemM)
