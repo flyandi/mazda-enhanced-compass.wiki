@@ -32,7 +32,7 @@ North America   | 	US 			| 	Connecticut 		| 	530MB		| 	443MB   | 	[Download](htt
 North America  	|	US  		|  	Delaware 			|  	170MB		| 	138MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MzRUWWgxUUtlOG8)
 North America 	|	US 			| 	District of Columbia| 	36MB		| 	33MB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SXlWazlQMElWRVU)
 North America  	|  	US  		|  	Florida 			|  	2.4GB		| 	2.2GB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8ZFJNWXFEcE1ndlk)
-North America  	| 	US 			|  	Main 				| 	1.1GB		| 	814MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8a0hmRkIxbFBsS3c)
+North America  	| 	US 			|  	Maine 				| 	1.1GB		| 	814MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8a0hmRkIxbFBsS3c)
 North America 	| 	US 			| 	Massachusetts 		| 	1.4GB		| 	1.1GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cUxhSE5SZFY5d2M)
 North America 	| 	US 			| 	Maryland 			| 	1.1GB		| 	924MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8aUtvSmx5ZXRRa2s)
 North America 	| 	US 			| 	Nevada 				|  	470MB		| 	392MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8T3ZHbFZIZ3l2WFE)
