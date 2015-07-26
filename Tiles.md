@@ -4,6 +4,9 @@ If you want to learn how to create your own tiles go to https://github.com/flyan
 
 All tile packs are in 7zip format which provides the best optimized compression. Most ZIP extractors support the 7zip format for extraction, if not you may need to install the 7zip extraction tool found [here](http://www.7-zip.org/).
 
+## Tip
+
+Since some tile packs are pretty large. Download or copy them directly to the ```./tiles/``` folder on the prepared SD-Card and extracted them directly on the SD-Card. That will safe time.
 
 ## Base Packs
 
