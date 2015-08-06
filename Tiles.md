@@ -15,7 +15,7 @@ Base packs are tile sets that include a view of the entire world. Download a bas
 Zone	 					|	Levels	|	Required	|	DL Size	|	Download
 ---							| 	---		|	---			|	---		| 	---
 World 						|	0-6		|	8MB			|	6MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8cU44TFNhVmlIMXc)
-World + United States 		| 	0-10	|	105MB		|	71MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8Rkg2WGZTSmg0S1E)
+World + United States 		| 	0-10	|	105MB		|	97MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8TUVxTWxfUkRMbVE)
 
 
 ## Tile Packs
@@ -38,12 +38,15 @@ North America 	| 	US 			| 	Maryland 			| 	1.1GB		| 	924MB 	| 	[Download](https:/
 North America 	| 	US 			| 	Nevada 				|  	470MB		| 	392MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8T3ZHbFZIZ3l2WFE)
 North America  	| 	US 			|	New Hampshire 		| 	560MB		| 	464MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3A5cEdMQ2IxVHc)
 North America  	| 	US 			| 	New Jersey			| 	1.2GB		| 	976MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8eHBhNU1NaVZ4dFE)
+North America 	| 	US 			| 	New Mexico 			|  	1.8GB		| 	1.4GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8aTZ3cVdtZHhHUkU)
 North America 	|	US 			| 	New York 			| 	2.7GB		| 	2.2GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8V3RjT1d3MTVvQms)
 North America  	|	US 			| 	Pennsylvania		| 	3.0GB		| 	2.5GB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8YXYzZnoxSVJwN2s)
 North America  	|	US 			| 	Rhode Island		| 	137MB		| 	120MB 	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8dFM4VHlGbXZ0THM)
-North America  	|  	US  		|   Texas 				|  	  			|   6GB 	|  	[Download]()
+North America 	|  	US  		|  	South Carolina 		|  	1.6GB		|  	1.3GB 	|  	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8S1lCelFZaEhpa2M)
+North America  	|  	US  		|   Texas 				|  	7.7GB 		|   6GB 	|  	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8LXBEY3NuMW9HWWM)
 North America	|	US			|	Vermont				|	442MB		| 	361MB 	|	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8SUNucS1WUE1PemM)
-North America  	| 	US 			| 	Virginia 			|  				|  	2.2GB  	| 	[Download]()
+North America  	| 	US 			| 	Virginia 			|  	2.6GB		|  	2.2GB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8MTdSYmU1QkN1SU0)
+North America  	| 	US 			| 	Washington 			|  	2.2GB		|  	1.8GB  	| 	[Download](https://drive.google.com/open?id=0B-GwhRSdJBq8NmVkZ3kxM01tVW8)
 
 
 ## Help with the project
